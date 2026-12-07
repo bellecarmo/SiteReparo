@@ -16,3 +16,4 @@ ChatGPT (conceito, texto, código, roteiro e imagem generativa); FFmpeg (convers
 - midia/: apresentação MP3 fornecida pelo grupo, com aproximadamente 43 segundos; voz de Leticia Aparecida.
 
 https://bellecarmo.github.io/SiteReparo/
+https://github.com/bellecarmo/SiteReparo.git
